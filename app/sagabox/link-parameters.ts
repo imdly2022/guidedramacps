@@ -58,12 +58,11 @@ export const linkRuleGuides: Record<Language, LinkRuleGuide> = {
 export const linkParameterGuides: Record<Language, ParameterGuide> = {
   zh: {
     title: "SagaBox 支持的链接参数列表",
-    intro: "SagaBox 已确认支持以下 12 个参数，另有 3 个兼容别名。用户通过推广链接访问时，系统会自动捕获并绑定链接中携带的这些参数。",
+    intro: "SagaBox 已确认支持以下 10 个参数，另有 2 个兼容别名。用户通过推广链接访问时，系统会自动捕获并绑定链接中携带的这些参数。",
     aliasLabel: "兼容别名",
     groups: [
-      { title: "归因与 Publisher", items: [
+      { title: "归因与流量来源", items: [
         { name: "click_id", alias: "clickid", description: "主点击 ID，用于关联点击与转化。" },
-        { name: "publisher_id", alias: "publisherid", description: "Publisher / 推广者 ID。" },
         { name: "sub_id", alias: "subid", description: "子渠道或自定义追踪标识。" },
         { name: "source", description: "流量来源。" },
       ] },
@@ -74,10 +73,9 @@ export const linkParameterGuides: Record<Language, ParameterGuide> = {
         { name: "gbraid", description: "Google GBRAID，使用 {gbraid} 回传。" },
         { name: "wbraid", description: "Google WBRAID，使用 {wbraid} 回传。" },
       ] },
-      { title: "广告活动、素材与链接", items: [
+      { title: "广告活动与素材", items: [
         { name: "campaign_id", description: "广告活动 ID。" },
         { name: "creative_id", description: "广告素材 ID。" },
-        { name: "link_id", description: "推广 / 跟踪链接 ID。" },
       ] },
     ],
     forwarding: "发生注册（registration）、购买（purchase）或退款（refund）转化时，SagaBox 会把所有已捕获的参数作为独立字段，随 Postback payload 回传给 DramaCPS。",
@@ -85,12 +83,11 @@ export const linkParameterGuides: Record<Language, ParameterGuide> = {
   },
   en: {
     title: "Supported SagaBox link parameters",
-    intro: "SagaBox confirms support for the following 12 parameters plus 3 compatible aliases. When a user visits through a promotional link, the system automatically captures and binds these parameters when present.",
+    intro: "SagaBox confirms support for the following 10 parameters plus 2 compatible aliases. When a user visits through a promotional link, the system automatically captures and binds these parameters when present.",
     aliasLabel: "Alias",
     groups: [
-      { title: "Attribution and Publishers", items: [
+      { title: "Attribution and traffic sources", items: [
         { name: "click_id", alias: "clickid", description: "Primary click identifier linking a click to its conversion." },
-        { name: "publisher_id", alias: "publisherid", description: "Publisher identifier." },
         { name: "sub_id", alias: "subid", description: "Sub-channel or custom tracking identifier." },
         { name: "source", description: "Traffic source." },
       ] },
@@ -101,10 +98,9 @@ export const linkParameterGuides: Record<Language, ParameterGuide> = {
         { name: "gbraid", description: "Google GBRAID; forward with {gbraid}." },
         { name: "wbraid", description: "Google WBRAID; forward with {wbraid}." },
       ] },
-      { title: "Campaign, creative and link", items: [
+      { title: "Campaign and creative", items: [
         { name: "campaign_id", description: "Advertising campaign identifier." },
         { name: "creative_id", description: "Ad creative identifier." },
-        { name: "link_id", description: "Promotion / tracking link identifier." },
       ] },
     ],
     forwarding: "When a registration, purchase or refund conversion occurs, SagaBox passes all captured parameters back to DramaCPS as dedicated fields in the Postback payload.",
@@ -112,12 +108,11 @@ export const linkParameterGuides: Record<Language, ParameterGuide> = {
   },
   pt: {
     title: "Lista de parâmetros aceitos pela SagaBox",
-    intro: "A SagaBox confirmou os 12 parâmetros abaixo e 3 aliases compatíveis. Quando o usuário acessa um link promocional, o sistema captura e vincula automaticamente os parâmetros presentes.",
+    intro: "A SagaBox confirmou os 10 parâmetros abaixo e 2 aliases compatíveis. Quando o usuário acessa um link promocional, o sistema captura e vincula automaticamente os parâmetros presentes.",
     aliasLabel: "Alias",
     groups: [
-      { title: "Atribuição e Publishers", items: [
+      { title: "Atribuição e origens de tráfego", items: [
         { name: "click_id", alias: "clickid", description: "ID principal que relaciona clique e conversão." },
-        { name: "publisher_id", alias: "publisherid", description: "Identificador do Publisher." },
         { name: "sub_id", alias: "subid", description: "Identificador de subcanal ou rastreamento personalizado." },
         { name: "source", description: "Origem do tráfego." },
       ] },
@@ -128,10 +123,9 @@ export const linkParameterGuides: Record<Language, ParameterGuide> = {
         { name: "gbraid", description: "Google GBRAID; encaminhe com {gbraid}." },
         { name: "wbraid", description: "Google WBRAID; encaminhe com {wbraid}." },
       ] },
-      { title: "Campanha, criativo e link", items: [
+      { title: "Campanha e criativo", items: [
         { name: "campaign_id", description: "Identificador da campanha." },
         { name: "creative_id", description: "Identificador do criativo." },
-        { name: "link_id", description: "Identificador do link promocional / de rastreamento." },
       ] },
     ],
     forwarding: "Quando ocorre uma conversão de cadastro (registration), compra (purchase) ou reembolso (refund), a SagaBox envia todos os parâmetros capturados à DramaCPS como campos dedicados no payload do Postback.",
@@ -139,12 +133,11 @@ export const linkParameterGuides: Record<Language, ParameterGuide> = {
   },
   es: {
     title: "Lista de parámetros admitidos por SagaBox",
-    intro: "SagaBox ha confirmado los 12 parámetros siguientes y 3 alias compatibles. Cuando un usuario visita un enlace promocional, el sistema captura y vincula automáticamente los parámetros presentes.",
+    intro: "SagaBox ha confirmado los 10 parámetros siguientes y 2 alias compatibles. Cuando un usuario visita un enlace promocional, el sistema captura y vincula automáticamente los parámetros presentes.",
     aliasLabel: "Alias",
     groups: [
-      { title: "Atribución y Publishers", items: [
+      { title: "Atribución y fuentes de tráfico", items: [
         { name: "click_id", alias: "clickid", description: "ID principal que relaciona el clic con la conversión." },
-        { name: "publisher_id", alias: "publisherid", description: "Identificador del Publisher." },
         { name: "sub_id", alias: "subid", description: "Identificador de subcanal o seguimiento personalizado." },
         { name: "source", description: "Fuente de tráfico." },
       ] },
@@ -155,10 +148,9 @@ export const linkParameterGuides: Record<Language, ParameterGuide> = {
         { name: "gbraid", description: "Google GBRAID; reenvía con {gbraid}." },
         { name: "wbraid", description: "Google WBRAID; reenvía con {wbraid}." },
       ] },
-      { title: "Campaña, creativo y enlace", items: [
+      { title: "Campaña y creativo", items: [
         { name: "campaign_id", description: "Identificador de campaña." },
         { name: "creative_id", description: "Identificador del creativo." },
-        { name: "link_id", description: "Identificador del enlace promocional / de seguimiento." },
       ] },
     ],
     forwarding: "Cuando ocurre una conversión de registro (registration), compra (purchase) o reembolso (refund), SagaBox devuelve a DramaCPS todos los parámetros capturados como campos independientes del payload del Postback.",
