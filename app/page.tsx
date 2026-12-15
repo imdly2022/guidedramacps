@@ -64,6 +64,14 @@ export default function Home() {
     document.documentElement.lang = content.htmlLang;
     const frame = requestAnimationFrame(() => {
       const id = window.location.hash.slice(1);
+      try {
+        const position = sessionStorage.getItem("matrix-scroll");
+        if (position !== null) {
+          sessionStorage.removeItem("matrix-scroll");
+          window.scrollTo(0, Number(position));
+          return;
+        }
+      } catch {}
       if (id) document.getElementById(id)?.scrollIntoView({ behavior: "instant", block: "start" });
     });
     return () => cancelAnimationFrame(frame);
@@ -139,6 +147,9 @@ export default function Home() {
           <p>{content.ui.heroText}</p>
           <div className="hero-actions">
             <button className="primary" onClick={() => jump("overview")}>{content.ui.start}<span>↓</span></button>
+            <a className="secondary matrix-entry" href={`/matrix?lang=${language}`} onClick={() => {
+              try { sessionStorage.setItem("matrix-return", JSON.stringify([location.href, window.scrollY])); } catch {}
+            }}>{{ zh: "矩阵运营（新手必看）", en: "Multi-Page Guide (Start Here)", pt: "Várias páginas (Comece aqui)", es: "Varias páginas (Empieza aquí)" }[language]}<span>→</span></a>
             <a className="secondary faq-entry" href={`/faq?lang=${language}`}>{faqLabels[language].entry}<span>→</span></a>
             <a className="sagabox-entry" href={`/sagabox?lang=${language}`}>{sagaBoxLabels[language]}<span>→</span></a>
             <a className="secondary" href="https://dramacps.com" target="_blank" rel="noreferrer">{content.ui.visit}<span>↗</span></a>
