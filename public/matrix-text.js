@@ -400,9 +400,9 @@ window.matrixText = {
   "Já publiquei um vídeo →"
  ],
  "手机检查入口，对照点击与订单": [
-  "Mobile check portal, match clicks to orders",
-  "Acceso de revisión móvil, compara clics y pedidos",
-  "Entrada de checagem pelo celular, compare cliques e pedidos"
+  "Test the link on your phone and compare clicks with orders",
+  "Prueba el enlace en el móvil y compara los clics con los pedidos",
+  "Teste o link no celular e compare cliques e pedidos"
  ],
  "查看首次发布的完整顺序": [
   "View the full first‑post workflow",
@@ -480,14 +480,14 @@ window.matrixText = {
   "80 perguntas frequentes ↗"
  ],
  "进阶 · SagaBox 回传 ↗": [
-  "Advanced · SagaBox sync ↗",
-  "Avanzado · Retroalimentación de SagaBox ↗",
-  "Avançado · Retorno SagaBox ↗"
+  "Advanced · SagaBox Postback ↗",
+  "Avanzado · Postback de SagaBox ↗",
+  "Avançado · Postback do SagaBox ↗"
  ],
  "怎么做？": [
-  "How to do it?",
-  "¿Cómo hacerlo?",
-  "Como fazer?"
+  "How does it work?",
+  "¿Cómo funciona?",
+  "Como funciona?"
  ],
  "设置 Facebook Page": [
   "Set up Facebook Page",
@@ -520,9 +520,9 @@ window.matrixText = {
   "Confirme a identidade de postagem, abra o curta pelo post no celular."
  ],
  "选学：": [
-  "Learn:",
-  "Aprende:",
-  "Selecione:"
+  "Optional:",
+  "Opcional:",
+  "Opcional:"
  ],
  "用 TKPostAI 批量发布": [
   "Batch post with TKPostAI",
@@ -530,9 +530,9 @@ window.matrixText = {
   "Publicar em lote com TKPostAI"
  ],
  "，选好主页，配上文案和链接，立即发或定时发。需要自动化时再看": [
-  "Choose the Page, add copy and link, post now or schedule. See automation guide if needed.",
-  ", elige la página, agrega copy y enlaces, publica ahora o programa. Solo revisa si necesitas automatizar.",
-  ", escolha a página, adicione copy e link, publique agora ou agende. Veja automação se precisar."
+  ": select the Page, add your caption and link, then publish now or schedule the post. For automation, see",
+  ": elige la página, añade el texto y el enlace y publica ahora o programa la publicación. Para automatizar, consulta",
+  ": escolha a página, adicione a legenda e o link e publique agora ou agende. Para automatizar, veja"
  ],
  "AI 操作示例": [
   "AI operation example",
@@ -545,29 +545,29 @@ window.matrixText = {
   "Por que começar pelo Facebook?"
  ],
  "Facebook 适合做": [
-  "Facebook works for",
-  "Facebook es ideal para",
-  "Facebook é adequado para"
+  "Facebook makes it easy to",
+  "Facebook facilita",
+  "O Facebook facilita"
  ],
  "主页矩阵": [
-  "Page matrix",
-  "Matriz de páginas",
-  "Matriz de páginas"
+  "manage multiple Pages",
+  "gestionar varias páginas",
+  "a gestão de várias páginas"
  ],
  "，也就是按语言或题材同时运营多个公共主页。只要能持续更新不同的优质内容，运营的主页越多，触达不同观众的机会就越多。": [
-  "Run multiple public Pages by language or genre. More Pages with fresh quality content = more audience reach.",
-  ", es decir, gestionar varias páginas públicas según idioma o temática. Mientras mantengas contenido de calidad, cuantas más páginas administres, más audiencias alcanzarás.",
-  ", ou seja, gerenciar várias páginas públicas por idioma ou tema. Quanto mais páginas com conteúdo de qualidade, mais alcance."
+  "by language or genre. The more Pages you can keep updated with distinct, high-quality content, the more chances you have to reach new viewers.",
+  "por idioma o género. Cuantas más páginas puedas mantener con contenido variado y de calidad, más oportunidades tendrás de llegar a otras audiencias.",
+  "por idioma ou gênero. Quanto mais páginas você conseguir atualizar com conteúdo variado e de qualidade, maiores serão as chances de alcançar novos públicos."
  ],
  "按我们的运营经验，TikTok 账号如果不能在视频里挂链接锚点，观众还要去个人主页找链接，点击率往往很低。YouTube 新频道前期播放量可能偏低，版权审核也严格。": [
-  "Our experience: TikTok can’t embed link anchors, so viewers must hunt on the profile—low click rates. New YouTube channels start slow and face strict copyright checks.",
-  "Según nuestra experiencia, si la cuenta de TikTok no permite enlaces en el video, los usuarios deben buscar el enlace en el perfil, lo que reduce la tasa de clics. Los canales nuevos de YouTube suelen tener bajo volumen inicial y auditorías de derechos estrictas.",
-  "Na nossa experiência, se contas do TikTok não podem inserir links nos vídeos, o público tem que buscar na bio, o CTR fica baixo. Canais novos no YouTube têm poucos views inicialmente e revisão de direitos rigorosa."
+  "In our experience, if your TikTok account can’t add a clickable link to a video, viewers have to visit your profile to find it. That extra step often leads to very low click-through rates. New YouTube channels may get few views at first, and copyright checks are strict.",
+  "Por nuestra experiencia, si tu cuenta de TikTok no permite añadir un enlace al video, los espectadores tienen que buscarlo en tu perfil. Ese paso extra suele reducir mucho la tasa de clics. Los canales nuevos de YouTube pueden tener pocas vistas al principio y los controles de derechos de autor son estrictos.",
+  "Na nossa experiência, se a sua conta do TikTok não permite colocar um link clicável no vídeo, o público precisa procurá-lo no perfil. Essa etapa extra costuma reduzir muito a taxa de cliques. Canais novos no YouTube podem ter poucas visualizações no início, e as verificações de direitos autorais são rigorosas."
  ],
  "推荐哪两个剧场？": [
-  "Which two streaming platforms to recommend?",
-  "¿Qué dos plataformas recomendar?",
-  "Quais duas plataformas recomendar?"
+  "Which two platforms do we recommend?",
+  "¿Qué dos plataformas recomendamos?",
+  "Quais são as duas plataformas que recomendamos?"
  ],
  "看热门榜 ↗": [
   "Check the hot charts ↗",

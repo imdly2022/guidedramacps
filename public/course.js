@@ -48,6 +48,7 @@
   const nodes = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
   while (nodes.nextNode()) {
     const node = nodes.currentNode;
+    if (node.data === "。") node.data = ".";
     if (!node.parentElement.closest("script, style, #courseLang") && /[\u4e00-\u9fff]/.test(node.data)) {
       let translated = translate(node.data);
       if (node.previousSibling && /[\p{L}\p{N}]/u.test(translated[0])) translated = " " + translated;
